@@ -273,13 +273,19 @@ export default function Home() {
 
           {/* CTA Button with Urgency */}
           <div className="flex items-center justify-center gap-4 animate-fade-in-up-more-delayed">
-            <Button 
-              size="lg" 
-              className="bg-green-500 hover:bg-green-600 text-black font-bold text-lg px-8 py-4 rounded-full shadow-lg shadow-green-500/25 hover:shadow-green-500/40 transition-all duration-300 transform hover:scale-105 backdrop-blur-sm animate-pulse-button"
-            >
-              QUERO ME TORNAR UM INVESTIDOR
-              <ArrowRight className="ml-2 w-5 h-5" />
-            </Button>
+           <Button
+  size="lg"
+  className="
+    bg-green-500 hover:bg-green-600 text-black font-bold
+    text-base sm:text-lg
+    px-4 py-2 sm:px-8 sm:py-4
+    rounded-full
+    whitespace-nowrap
+  "
+>
+  QUERO ME TORNAR UM INVESTIDOR
+  <ArrowRight className="ml-2 w-5 h-5" />
+</Button>
             <Badge className="bg-red-500 text-white px-3 py-1 rounded-full animate-pulse backdrop-blur-sm">
               Últimas Vagas!
             </Badge>
@@ -482,13 +488,19 @@ export default function Home() {
           </div>
 
           <div className="text-center">
-            <Button 
-              size="lg" 
-              className="bg-green-500 hover:bg-green-600 text-black font-bold text-lg px-8 py-4 rounded-full shadow-lg shadow-green-500/25 hover:shadow-green-500/40 transition-all duration-300 transform hover:scale-105"
-            >
-              QUERO ME TORNAR UM INVESTIDOR
-              <ArrowRight className="ml-2 w-5 h-5" />
-            </Button>
+            <Button
+  size="lg"
+  className="
+    bg-green-500 hover:bg-green-600 text-black font-bold
+    text-base sm:text-lg
+    px-4 py-2 sm:px-8 sm:py-4
+    rounded-full
+    whitespace-nowrap
+  "
+>
+  QUERO ME TORNAR UM INVESTIDOR
+  <ArrowRight className="ml-2 w-5 h-5" />
+</Button>
           </div>
         </div>
       </section>
@@ -641,7 +653,7 @@ export default function Home() {
             <Card className="bg-gradient-to-br from-gray-900/50 to-yellow-500/10 border-yellow-500/30 backdrop-blur-sm hover:border-yellow-500/50 transition-all duration-300">
               <CardContent className="p-6">
                 <div className="w-16 h-16 bg-yellow-500/20 rounded-full flex items-center justify-center mb-4">
-                  <BookIcon className="w-8 h-8 text-yellow-400" />
+                  <BookIcon />
                 </div>
                 <h3 className="text-xl font-bold text-white mb-3">E-book Exclusivo</h3>
                 <p className="text-gray-400 mb-4">Guia completo sobre investimentos passivos (R$ 197 de valor)</p>
